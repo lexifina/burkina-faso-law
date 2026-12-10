@@ -183,3 +183,5 @@ Constitution · 2 versions, from 2015-11-26 (latest in force: 2024-11-21) · <ht
 | Article 169 | [art-169.md](art-169.md) | 0 |  |
 | Préambule | [preambule.md](preambule.md) | 0 |  |
 | Structure (titres et chapitres) | [structure.md](structure.md) | 0 |  |
+
+- [notes.json](notes.json) : notes sur le statut de la Constitution (primauté de la Charte de la Transition du 14 octobre 2022, article 24).
